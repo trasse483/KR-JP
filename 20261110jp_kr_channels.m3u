@@ -11,6 +11,8 @@
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 #EXTINF:-1 tvg-name="NHK E" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK E
 http://103.255.250.178:5002/hdgd02.m3u8?gid=hdgd02&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+#EXTINF:-1 tvg-name="NHK E (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK E (2)
+http://103.255.250.178:5002/gd02.m3u8?gid=gd02&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/512px-Nippon_TV_logo_2014.svg.png" group-title="JP",NTV
 http://103.255.250.192:5002/hdgd03.m3u8?gid=hdgd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="NTV (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/512px-Nippon_TV_logo_2014.svg.png" group-title="JP",NTV (540p)
@@ -21,6 +23,8 @@ http://103.255.250.178:5002/hdgd06.m3u8?gid=hdgd06&token=guoziyun&channel=zhongy
 http://103.255.250.178:5002/gd06.m3u8?gid=gd06&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/TBS_logo_2020.svg/512px-TBS_logo_2020.svg.png" group-title="JP",TBS
 http://208.80.248.46:5002/hdgd04.m3u8?gid=hdgd04&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+#EXTINF:-1 tvg-name="TBS (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/TBS_logo_2020.svg/512px-TBS_logo_2020.svg.png" group-title="JP",TBS (2)
+http://208.80.248.46:5002/gd04.m3u8?gid=gd04&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/TV_Tokyo_logo_2023.svg/512px-TV_Tokyo_logo_2023.svg.png" group-title="JP",TV Tokyo
 http://103.255.250.192:5002/hdgd07.m3u8?gid=hdgd07&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TV Tokyo (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/TV_Tokyo_logo_2023.svg/512px-TV_Tokyo_logo_2023.svg.png" group-title="JP",TV Tokyo (540p)
@@ -33,7 +37,7 @@ http://67.215.237.218:5002/gd05.m3u8?gid=gd05&token=guoziyun&channel=zhongying&u
 http://208.80.248.46:5002/hdgd08.m3u8?gid=hdgd08&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TOKYO MX1 (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TOKYO_MX_logo.svg/512px-TOKYO_MX_logo.svg.png" group-title="JP",TOKYO MX1 (540p)
 http://208.80.248.46:5002/gd08.m3u8?gid=gd08&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
-#EXTINF:-1 tvg-name="NHK Osaka Sogo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK Osaka Sogo
+#EXTINF:-1 tvg-name="NHK Osaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK Osaka
 http://103.255.250.178:5002/gx06.m3u8?gid=gx06&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="Sun Television" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sun_Television_logo.svg/512px-Sun_Television_logo.svg.png" group-title="JP",Sun Television
 http://103.255.250.192:5002/gx07.m3u8?gid=gx07&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
