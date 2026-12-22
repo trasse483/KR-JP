@@ -14,9 +14,9 @@ http://103.255.250.178:5002/hdgd02.m3u8?gid=hdgd02&token=guoziyun&channel=zhongy
 #EXTINF:-1 tvg-name="NHK E (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK E (2)
 http://103.255.250.178:5002/gd02.m3u8?gid=gd02&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/512px-Nippon_TV_logo_2014.svg.png" group-title="JP",NTV
-http://103.255.250.192:5002/hdgd03.m3u8?gid=hdgd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://208.80.248.46:5002/hdgd03.m3u8?gid=hdgd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="NTV (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/512px-Nippon_TV_logo_2014.svg.png" group-title="JP",NTV (540p)
-http://103.255.250.192:5002/gd03.m3u8?gid=gd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://208.80.248.46:5002/gd03.m3u8?gid=gd03&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TV Asahi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/TV_Asahi_logo_2023.svg/512px-TV_Asahi_logo_2023.svg.png" group-title="JP",TV Asahi
 http://103.255.250.178:5002/hdgd06.m3u8?gid=hdgd06&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TV Asahi (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/TV_Asahi_logo_2023.svg/512px-TV_Asahi_logo_2023.svg.png" group-title="JP",TV Asahi (540p)
