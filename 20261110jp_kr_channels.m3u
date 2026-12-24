@@ -30,9 +30,9 @@ http://103.255.250.192:5002/hdgd07.m3u8?gid=hdgd07&token=guoziyun&channel=zhongy
 #EXTINF:-1 tvg-name="TV Tokyo (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/TV_Tokyo_logo_2023.svg/512px-TV_Tokyo_logo_2023.svg.png" group-title="JP",TV Tokyo (540p)
 http://103.255.250.192:5002/gd07.m3u8?gid=gd07&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="Fuji TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Fuji_TV_logo_2023.svg/512px-Fuji_TV_logo_2023.svg.png" group-title="JP",Fuji TV
-http://103.255.250.192:5002/hdgd05.m3u8?gid=hdgd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://208.80.248.46:5002/hdgd05.m3u8?gid=hdgd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="Fuji TV (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Fuji_TV_logo_2023.svg/512px-Fuji_TV_logo_2023.svg.png" group-title="JP",Fuji TV (540p)
-http://103.255.250.192:5002/gd05.m3u8?gid=gd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
+http://208.80.248.46:5002/gd05.m3u8?gid=gd05&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TOKYO MX1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TOKYO_MX_logo.svg/512px-TOKYO_MX_logo.svg.png" group-title="JP",TOKYO MX1
 http://208.80.248.46:5002/hdgd08.m3u8?gid=hdgd08&token=guoziyun&channel=zhongying&uin=159413&ts=0&sign=&playseek=0
 #EXTINF:-1 tvg-name="TOKYO MX1 (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TOKYO_MX_logo.svg/512px-TOKYO_MX_logo.svg.png" group-title="JP",TOKYO MX1 (540p)
